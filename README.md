@@ -1,2 +1,0 @@
-# smashh
-Analisis Badminton
